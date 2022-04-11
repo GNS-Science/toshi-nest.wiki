@@ -15,7 +15,7 @@ const SelectControlExample = () => {
   const [selection, setSelection] = useState(options[0]);
 
   return (
-    <SelectControl selection={selection} options={options} setOptions={setSelection} name={"select control demo}/>
+    <SelectControl selection={selection} options={options} setSelection={setSelection} name={"select control demo}/>
   )
 };
 ```
@@ -24,7 +24,7 @@ const SelectControlExample = () => {
 |--------------|-----------|
 |selection     |string   |
 |options       |string[]    |
-|setOptions    |(selection: string) => void |
+|setSelection    |(selection: string) => void |
 |name          |string|
 
 
