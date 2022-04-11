@@ -15,13 +15,14 @@ const SelectControlExample = () => {
   const [selection, setSelection] = useState(options[0]);
 
   return (
-    <SelectControl options={options} setOptions={setSelection} name={"select control demo}/>
+    <SelectControl selection={selection} options={options} setOptions={setSelection} name={"select control demo}/>
   )
 };
 ```
 **props**
 |Prop          |type        |
 |--------------|-----------|
+|selection     |string   |
 |options       |string[]    |
 |setOptions    |(selection: string) => void |
 |name          |string|
@@ -36,7 +37,7 @@ The `<ControlsBar/>` component takes a list of children, displays them with flex
 
 ```
 import React from "react";
-import { ControlsBar } from "@gns-science/toshi-next";
+import { ControlsBar } from "@gns-science/toshi-nest";
 
 const ControlsBarDemo = () => {
   return (
